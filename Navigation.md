@@ -10,4 +10,6 @@
 
 *Page [`7`](pages/page7.md)* ---|--- *Page [`8`](pages/page8.md)*
 
+*Page [`9`](pages/page9.md)*
+
 [![image](storage/pfps-preview.png)](README.md)
