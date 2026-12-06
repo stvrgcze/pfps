@@ -1,5 +1,5 @@
 ## **page 7**
-> [<--prev](page6.md) | [nav](../Navigation.md) | [next-->](page8.md)
+> [<--prev](page06.md) | [nav](../Navigation.md) | [next-->](page08.md)
 #
 <img alt="pfp 31" src="../pfps/pfp.31.jpg" />
 <img alt="pfp 32" src="../pfps/pfp.32.jpg" />
@@ -9,4 +9,4 @@
 
 
 ---
-> [<--prev](page6.md) | [nav](../Navigation.md) | [next-->](page8.md)
+> [<--prev](page06.md) | [nav](../Navigation.md) | [next-->](page08.md)
